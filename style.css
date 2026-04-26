@@ -1,0 +1,166 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  font-family:Arial, sans-serif;
+  background:#f3f4f6;
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  padding:20px;
+  transition:0.3s;
+}
+
+.container{
+  width:100%;
+  max-width:500px;
+}
+
+.box{
+  background:#ffffff;
+  padding:25px;
+  border-radius:18px;
+  box-shadow:0 10px 30px rgba(0,0,0,0.1);
+}
+
+h1{
+  text-align:center;
+  margin-bottom:18px;
+}
+
+.top-bar{
+  display:grid;
+  grid-template-columns:2fr 1.4fr auto;
+  gap:8px;
+}
+
+input{
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:8px;
+  font-size:15px;
+  width:100%;
+}
+
+button{
+  padding:10px 14px;
+  border:none;
+  border-radius:8px;
+  cursor:pointer;
+  background:#2563eb;
+  color:white;
+  font-weight:bold;
+}
+
+button:hover{
+  opacity:0.9;
+}
+
+#searchInput{
+  margin-top:10px;
+}
+
+.filters{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:8px;
+  margin-top:10px;
+}
+
+.filters button{
+  background:#6b7280;
+}
+
+.counter{
+  text-align:center;
+  margin-top:12px;
+  font-weight:bold;
+  font-size:14px;
+}
+
+ul{
+  list-style:none;
+  margin-top:15px;
+}
+
+li{
+  background:#eef2f7;
+  padding:12px;
+  border-radius:10px;
+  margin-top:10px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:10px;
+}
+
+.task-info{
+  flex:1;
+}
+
+.task-text{
+  font-weight:bold;
+  cursor:pointer;
+}
+
+.task-date{
+  font-size:13px;
+  color:#666;
+  margin-top:4px;
+}
+
+.actions{
+  display:flex;
+  gap:6px;
+}
+
+.done{
+  text-decoration:line-through;
+  color:gray;
+}
+
+.dark{
+  background:#0f172a;
+  color:white;
+}
+
+.dark .box{
+  background:#1e293b;
+}
+
+.dark input{
+  background:#334155;
+  color:white;
+  border:1px solid #475569;
+}
+
+.dark li{
+  background:#334155;
+}
+
+.dark .task-date{
+  color:#cbd5e1;
+}
+
+.dark .filters button{
+  background:#94a3b8;
+  color:black;
+}
+
+@media(max-width:600px){
+  .top-bar{
+    grid-template-columns:1fr;
+  }
+
+  .filters{
+    grid-template-columns:1fr 1fr;
+  }
+
+  button{
+    width:100%;
+  }
+}
